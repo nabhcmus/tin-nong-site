@@ -12,7 +12,7 @@
     <img src="logo.png" alt="Tin Nóng Dễ Hiểu logo">
     <div>
       <div class="name">Tin Nong Uploader</div>
-      <div class="sub">Publishing tool for the "Tin Nóng Dễ Hiểu" channel</div>
+      <div class="sub">Publishing tool for the "Tin Nóng Dễ Hiểu" channels</div>
     </div>
   </header>
   <nav>
@@ -22,28 +22,35 @@
   </nav>
 
   <h1>What this tool does</h1>
-  <p>Tin Nong Uploader is a private, single-user command-line tool. It uploads short explainer videos that I produce to my own YouTube channel,
-    <a href="https://www.youtube.com/@tinnongdehieu">Tin Nóng Dễ Hiểu (@tinnongdehieu)</a>, using the YouTube Data API v3.</p>
+  <p>Tin Nong Uploader is a private, single-user command-line tool. It uploads short explainer videos that I produce to my own accounts:</p>
+  <ul>
+    <li>YouTube: <a href="https://www.youtube.com/@tinnongdehieu">Tin Nóng Dễ Hiểu (@tinnongdehieu)</a>, using the YouTube Data API v3.</li>
+    <li>TikTok: my own Tin Nóng Dễ Hiểu account, using the TikTok Content Posting API. Videos are sent to my TikTok inbox as drafts; I open the TikTok app, review each draft and post it myself.</li>
+  </ul>
 
   <div class="card">
     <strong>How it works</strong>
     <ul>
       <li>I write each script from news reports that are cross-checked against at least two Vietnamese news sources.</li>
       <li>The tool renders a vertical video with original graphics and a licensed synthetic voice (Piper vi_VN-vais1000, CC BY 4.0).</li>
-      <li>I review every video myself. Only after I approve it does the tool call <code>videos.insert</code> to upload it to my channel.</li>
-      <li>Sign-in uses Google OAuth 2.0 (device flow) with the single scope <code>youtube.upload</code>. Access tokens last about one hour and no refresh token is stored.</li>
+      <li>I review every video myself. Only after I approve it does the tool upload it to my own account.</li>
+      <li>YouTube sign-in uses Google OAuth 2.0 (device flow) with the single scope <code>youtube.upload</code>.</li>
+      <li>TikTok sign-in uses TikTok Login Kit with the scopes <code>user.info.basic</code> and <code>video.upload</code>.</li>
     </ul>
   </div>
 
   <h2>Who can use it</h2>
-  <p>Only me, the owner of the channel. There is no public sign-up, no other users, and the tool never accesses anyone else's YouTube data.</p>
+  <p>Only me, the owner of these accounts. There is no public sign-up, no other users, and the tool never accesses anyone else's data.</p>
 
-  <h2>YouTube</h2>
+  <h2>Platform terms</h2>
   <p>This tool uses YouTube API Services. By using it you agree to be bound by the
-    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
-    See also the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> and this tool's <a href="privacy.html">Privacy Policy</a>.</p>
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+    (see also the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>).
+    It also uses TikTok for Developers APIs, subject to the
+    <a href="https://www.tiktok.com/legal/terms-of-service">TikTok Terms of Service</a>.
+    See this tool's <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
 
-  <footer>Tin Nong Uploader · operated by the owner of the YouTube channel Tin Nóng Dễ Hiểu · Contact: the <a href="https://www.facebook.com/tinnongdehieu">Tin Nóng Dễ Hiểu Facebook page</a> (send a message)</footer>
+  <footer>Tin Nong Uploader · operated by the owner of the Tin Nóng Dễ Hiểu channels · Contact: the <a href="https://www.facebook.com/tinnongdehieu">Tin Nóng Dễ Hiểu Facebook page</a> (send a message)</footer>
 </main>
 </body>
 </html>
