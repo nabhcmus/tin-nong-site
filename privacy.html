@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Tin Nong Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Tin Nóng Dễ Hiểu logo">
+    <div>
+      <div class="name">Tin Nong Uploader</div>
+      <div class="sub">Privacy Policy · Last updated: 27 November 2026</div>
+    </div>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+
+  <h1>Privacy Policy</h1>
+  <p>Tin Nong Uploader ("the tool") is a private, single-user tool that uploads videos to the YouTube channel
+    <a href="https://www.youtube.com/@tinnongdehieu">Tin Nóng Dễ Hiểu</a>. Its only user is the channel owner.
+    This policy explains what information the tool accesses, how it is used, stored and shared, and how to revoke access.</p>
+
+  <h2>YouTube API Services</h2>
+  <p>The tool uses YouTube API Services. By using the tool you agree to be bound by the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+    Google's handling of your information is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>Information the tool accesses</h2>
+  <ul>
+    <li><strong>OAuth access token</strong> for the authenticated Google account, limited to the scope <code>https://www.googleapis.com/auth/youtube.upload</code>.</li>
+    <li><strong>The video ID and URL</strong> returned by YouTube after an upload.</li>
+  </ul>
+  <p>The tool does not read channel analytics, subscribers, comments, playlists, watch history, contacts, email addresses or any other user data, and it does not access any other person's YouTube account.</p>
+
+  <h2>How the information is used</h2>
+  <ul>
+    <li>The access token is used only to call <code>videos.insert</code> to upload a video the owner has reviewed and approved.</li>
+    <li>The video ID and URL are kept in a local log so the same video is not uploaded twice.</li>
+  </ul>
+
+  <h2>How the information is stored</h2>
+  <ul>
+    <li>Access tokens are kept in memory or in a temporary file on the owner's computer for at most about one hour, until they expire. No refresh token is requested or stored.</li>
+    <li>The local upload log contains only video IDs, URLs, dates and file names of the owner's own uploads.</li>
+    <li>Nothing is stored on any server operated by the tool; the tool has no server.</li>
+  </ul>
+
+  <h2>How the information is shared</h2>
+  <p>The tool does not share, sell or transfer any information to third parties. Information is sent only to Google/YouTube as needed to perform the upload.</p>
+
+  <h2>Cookies and tracking</h2>
+  <p>The tool is a command-line program. It does not use cookies, analytics or any tracking. This website does not set cookies either.</p>
+
+  <h2>Revoking access and deleting data</h2>
+  <ul>
+    <li>Access can be revoked at any time on the Google security settings page:
+      <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</li>
+    <li>Revoking access immediately invalidates any token the tool holds. The local upload log can be deleted at any time by the owner; on request, it will be deleted within 7 days.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published on this page with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: via the <a href="https://www.facebook.com/tinnongdehieu">Tin Nóng Dễ Hiểu Facebook page</a> (send a message)</p>
+
+  <footer>Tin Nong Uploader · <a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</main>
+</body>
+</html>
